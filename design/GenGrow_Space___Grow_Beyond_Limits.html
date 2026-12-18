@@ -1,0 +1,962 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GenGrow Space — Grow Beyond Limits</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fd2658052d6ea45b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E59F24',
+        'success': '#1B6E43',
+        'on-success': '#FFFFFF',
+        'light-primary': '#002F93',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F47B5',
+        'light-on-primary-container': '#B2C1FF',
+        'light-secondary': '#815600',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FCB339',
+        'light-on-secondary-container': '#6C4700',
+        'light-tertiary': '#682300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B22',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#DAD9E3',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F2FC',
+        'light-surface-container': '#EEEDF7',
+        'light-surface-container-high': '#E8E7F1',
+        'light-surface-container-highest': '#E2E1EB',
+        'light-on-surface': '#1A1B22',
+        'light-surface-variant': '#E0E1F2',
+        'light-on-surface-variant': '#444653',
+        'light-outline': '#747684',
+        'light-outline-variant': '#C4C5D5',
+        'light-inverse-surface': '#2F3037',
+        'light-inverse-on-surface': '#F1F0FA',
+        'light-inverse-primary': '#B6C4FF',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#00277E',
+        'dark-primary-container': '#1F47B5',
+        'dark-on-primary-container': '#B2C1FF',
+        'dark-secondary': '#FFBA4B',
+        'dark-on-secondary': '#442B00',
+        'dark-secondary-container': '#CB8901',
+        'dark-on-secondary-container': '#422A00',
+        'dark-tertiary': '#FFB597',
+        'dark-on-tertiary': '#591D00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#12131A',
+        'dark-on-background': '#E2E1EB',
+        'dark-surface': '#12131A',
+        'dark-surface-dim': '#12131A',
+        'dark-surface-bright': '#383940',
+        'dark-surface-container-lowest': '#0C0E14',
+        'dark-surface-container-low': '#1A1B22',
+        'dark-surface-container': '#1E1F26',
+        'dark-surface-container-high': '#282A31',
+        'dark-surface-container-highest': '#33343C',
+        'dark-on-surface': '#E2E1EB',
+        'dark-surface-variant': '#444653',
+        'dark-on-surface-variant': '#C4C5D5',
+        'dark-outline': '#8E909F',
+        'dark-outline-variant': '#444653',
+        'dark-inverse-surface': '#E2E1EB',
+        'dark-inverse-on-surface': '#2F3037',
+        'dark-inverse-primary': '#3156C3',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '64px',
+        'section-lg': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-metric': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-28 flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-xs shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZX5wttmfXDPY7lGXtrAAEUZ6eTKVRDSCjp-nn8Tee04Jv9jG-32HlqBPj7J9uNuf77lZ1GJyUxVX3kN4dXyzYl2BnNgEYlRhnBDdvhxpa8v-9ua_yjqDiPeexQe1KPDW03-th1WfU1X2cL81cQMBDNC8lo2gRCEejNiYaOl0DIrUNIFxfjr6FtitFzxHksbNxyfgn7JfriAsBCBHZdofJLkvo96PH9_5JqVYx5w6wgkFCJhE0ujJhevM" alt="GenGrow Space logo" class="w-16 h-16 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="045574497ac8a558===../../uploads/whatsapp-image-2026-12-18-at-22-52-57-52738c.jpg">
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">GenGrow Space</span>
+            <span class="hidden sm:inline font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Grow Beyond Limits.</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#about" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#services" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Services</span>
+          </a>
+          <a href="#process" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Process</span>
+          </a>
+          <a href="#work" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Our Work</span>
+          </a>
+          <a href="#enquiry-section" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="#enquiry-section" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-md md:px-gutter-lg py-2.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="md:hidden" data-design-text-token="label-lg">Let&#39;s Talk</span>
+            <span class="hidden md:inline" data-design-text-token="label-lg">Start a Conversation</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-md">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Column (7 cols) -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start rounded-full bg-light-secondary-container px-gutter-md py-1.5">
+              <span class="font-mono text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">PERSONAL BRANDING · DIGITAL MARKETING · CREATIVE PRODUCTION · WEB · GROWTH</span>
+            </div>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Your Vision. Our Creativity. Your Growth.</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <div class="flex flex-col gap-gutter-sm max-w-prose">
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">We help businesses build powerful brands, create meaningful digital experiences, and grow through strategic marketing and creative solutions.</p>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                From building your brand identity to managing your digital presence, we bring strategy, creativity, and execution together under one roof.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="mailto:hello@gengrowspace.com" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-3 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">trending_up</span>
+                <span data-design-text-token="label-lg">Let’s Grow Together</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#work" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant px-gutter-lg py-3 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Explore Our Work</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column (5 cols): Studio Visual + Brand Snapshot -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDkX92OjRaJAeOqFA4MCt_32kUz4Ey6MDs24W6KFjHrcz8kHTgsfwDtYqrmsUJd4CEJntQVpY3SZX_I0byBBRU41JAW_suEFY7OOLunNMnSWYodhVK0iKj_ERkQ7ZclJFb0WmvxCWH9iRMjJlei3kYemZlgcQoGdI0rbAraUnqzLAqMy4OALEbcXb-26GJyJegBhB40pE51DYBA07gOOIIqjZyWXUOdPGJB6woceZI9WG0_okS5tjKQn7M7ob4" alt="GenGrow Space creative branding and digital marketing studio desk" class="w-full h-72 md:h-80 object-cover" data-stitch-original-src="acbb3d759c02e96f===../../images/gengrow_hero_studio.jpg">
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                
+                
+              </div>
+              <div class="flex flex-col gap-gutter-xs border-t sm:border-t-0 sm:border-l border-light-outline-variant pt-gutter-md sm:pt-0 sm:pl-gutter-md">
+                <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">SERVICE REACH</span>
+                <span class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Hyderabad · India</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Introduction & About Us -->
+      <section id="about" class="bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-md">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Left Column: Introduction & Who We Are -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Introduction · About Us</span>
+              <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">More Than an Agency. Your Growth Partner.</h2>
+              <p class="font-body text-body-lg text-light-on-surface text-pretty" data-design-text-token="body-lg">
+                We Are GenGrow Space. We Build Brands With Purpose.
+              </p>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                At GenGrow Space, we believe every business has the potential to become something bigger. We combine creative thinking, strategic planning, and digital expertise to help businesses stand out, connect with their audience, and grow with confidence.
+              </p>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                We don’t believe in one-size-fits-all solutions. Every business has a different story, audience, and ambition. Whether you’re launching a new business or taking an established brand to the next level, we’re here to make your next move count.
+              </p>
+            </div>
+
+            <!-- Right Column: Mission, Vision, Philosophy & Values -->
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Our Mission</span>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  To empower businesses with creative ideas, strategic marketing, and digital solutions that create meaningful brand growth.
+                </p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+                <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Our Vision</span>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  To become a trusted growth partner for businesses by making professional branding, creativity, and digital opportunities accessible to brands of every size.
+                </p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="sm:col-span-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Our Philosophy</span>
+                  <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Think Creatively. Plan Strategically. Grow Consistently.</span>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">• Creativity with purpose</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">• Honesty &amp; transparency</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">• Client-first thinking</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">• Quality-driven execution</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">• Continuous learning</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">• Long-term relationships</span>
+                </div>
+              </article>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- What We Do / Complete Solutions (7 Services Interactive Tabs) -->
+      <section id="services" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-md">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">What We Do · Complete Solutions</span>
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Everything Your Brand Needs to Grow.</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Integrated creative, branding, production, and digital growth solutions under one roof. Select a service to inspect deliverables.</p>
+          </div>
+        </div>
+
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-gutter-lg">
+          <div role="tablist" aria-label="GenGrow Space services" class="flex flex-wrap items-center gap-gutter-sm">
+            <button role="tab" id="tab-svc-1" aria-selected="true" aria-controls="panel-svc-1" tabindex="0" class="rounded-full px-gutter-md py-2 font-body text-label-lg bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">01. Branding</span>
+            </button>
+            <button role="tab" id="tab-svc-2" aria-selected="false" aria-controls="panel-svc-2" tabindex="-1" class="rounded-full px-gutter-md py-2 font-body text-label-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">02. Digital Marketing</span>
+            </button>
+            <button role="tab" id="tab-svc-3" aria-selected="false" aria-controls="panel-svc-3" tabindex="-1" class="rounded-full px-gutter-md py-2 font-body text-label-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">03. Social Media</span>
+            </button>
+            <button role="tab" id="tab-svc-4" aria-selected="false" aria-controls="panel-svc-4" tabindex="-1" class="rounded-full px-gutter-md py-2 font-body text-label-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">04. Creative Production</span>
+            </button>
+            <button role="tab" id="tab-svc-5" aria-selected="false" aria-controls="panel-svc-5" tabindex="-1" class="rounded-full px-gutter-md py-2 font-body text-label-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">05. Website Development</span>
+            </button>
+            <button role="tab" id="tab-svc-6" aria-selected="false" aria-controls="panel-svc-6" tabindex="-1" class="rounded-full px-gutter-md py-2 font-body text-label-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">06. Content Marketing</span>
+            </button>
+            <button role="tab" id="tab-svc-7" aria-selected="false" aria-controls="panel-svc-7" tabindex="-1" class="rounded-full px-gutter-md py-2 font-body text-label-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <span data-design-text-token="label-lg">07. Google Business Profile</span>
+            </button>
+          </div>
+
+          <!-- Service 01 -->
+          <div role="tabpanel" id="panel-svc-1" aria-labelledby="tab-svc-1" tabindex="0" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">01. Branding &amp; Brand Identity</span>
+              <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Memorable identities built to stand out.</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">We create memorable brand identities that communicate your business values and make your brand unmistakable across every touchpoint.</p>
+              <div class="pt-gutter-xs">
+                <a href="mailto:hello@gengrowspace.com" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Discuss Your Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Brand strategy</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Logo design</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Brand identity development</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Brand guidelines</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Marketing creatives</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Brand positioning</div>
+            </div>
+          </div>
+
+          <!-- Service 02 -->
+          <div role="tabpanel" id="panel-svc-2" aria-labelledby="tab-svc-2" tabindex="0" hidden class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">02. Digital Marketing</span>
+              <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Reach the right audience and convert attention.</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">We help businesses reach the right audience, build awareness, and generate meaningful engagement through targeted digital platforms.</p>
+              <div class="pt-gutter-xs">
+                <a href="mailto:hello@gengrowspace.com" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Discuss Your Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Digital marketing strategy</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Social media marketing</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Meta advertising campaigns</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Content marketing</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Campaign planning</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Performance monitoring</div>
+            </div>
+          </div>
+
+          <!-- Service 03 -->
+          <div role="tabpanel" id="panel-svc-3" aria-labelledby="tab-svc-3" tabindex="0" hidden class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">03. Social Media Management</span>
+              <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">More than a page—your brand’s digital identity.</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Build a consistent and engaging digital presence through structured planning, creative publishing, and full-account management.</p>
+              <div class="pt-gutter-xs">
+                <a href="mailto:hello@gengrowspace.com" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Discuss Your Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Social media strategy</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Content calendars</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Instagram &amp; Facebook management</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Creative post designs</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Reels &amp; short-form content</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Captions &amp; page optimization</div>
+            </div>
+          </div>
+
+          <!-- Service 04 -->
+          <div role="tabpanel" id="panel-svc-4" aria-labelledby="tab-svc-4" tabindex="0" hidden class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">04. Creative Production</span>
+              <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Visual stories that connect with your audience.</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">We bring ideas to life through studio photography, commercial videography, reels production, and crisp post-production editing.</p>
+              <div class="pt-gutter-xs">
+                <a href="mailto:hello@gengrowspace.com" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Discuss Your Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Concept &amp; creative direction</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Photography &amp; videography</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Reels production</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Promotional videos</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Video editing</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Event &amp; brand coverage</div>
+            </div>
+          </div>
+
+          <!-- Service 05 -->
+          <div role="tabpanel" id="panel-svc-5" aria-labelledby="tab-svc-5" tabindex="0" hidden class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">05. Website Development</span>
+              <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Your digital storefront, built for conversion.</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">We create fast, mobile-responsive websites that showcase your brand clearly and make it effortless for customers to connect with you.</p>
+              <div class="pt-gutter-xs">
+                <a href="mailto:hello@gengrowspace.com" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Discuss Your Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Business &amp; portfolio websites</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">High-converting landing pages</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">UI/UX website design</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Full-stack web development</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Mobile-responsive design</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Ongoing website maintenance</div>
+            </div>
+          </div>
+
+          <!-- Service 06 -->
+          <div role="tabpanel" id="panel-svc-6" aria-labelledby="tab-svc-6" tabindex="0" hidden class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">06. Content Marketing</span>
+              <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Purposeful stories that build lasting trust.</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Tell your brand story through creative concepts, compelling copy, and campaign narratives that strengthen audience connection.</p>
+              <div class="pt-gutter-xs">
+                <a href="mailto:hello@gengrowspace.com" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Discuss Your Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Content strategy</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Creative ideation</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Brand storytelling</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Promotional content</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Reels concepts</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Social media campaigns</div>
+            </div>
+          </div>
+
+          <!-- Service 07 -->
+          <div role="tabpanel" id="panel-svc-7" aria-labelledby="tab-svc-7" tabindex="0" hidden class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">07. Google Business Profile &amp; Local Visibility</span>
+              <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Help local customers discover you first.</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Strengthen your local digital presence so nearby customers find accurate details, fresh photos, and trusted reviews when they search.</p>
+              <div class="pt-gutter-xs">
+                <a href="mailto:hello@gengrowspace.com" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">Discuss Your Project</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Google Business Profile setup</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Profile optimization</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Business info management</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Photo &amp; update management</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Local visibility strategy</div>
+              <div class="rounded-sm bg-light-surface-container-low p-gutter-md font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Review management guidance</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose GenGrow Space + Our Process -->
+      <section id="process" class="bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-md flex flex-col gap-section-sm">
+
+          <!-- Why Choose GenGrow Space -->
+          <div class="flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Why Choose GenGrow Space</span>
+              <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">We Think Beyond Marketing. We Think About Growth.</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Creative Thinking</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Every brand deserves ideas that make it memorable.</p>
+              </article>
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Strategic Approach</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">We plan before we execute.</p>
+              </article>
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Complete Solutions</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Strategy, design, production, and digital execution in one place.</p>
+              </article>
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Client-Focused</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Every project starts with understanding your business.</p>
+              </article>
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Consistent Execution</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">We focus on quality, communication, and consistency.</p>
+              </article>
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Growth Mindset</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">We believe in building long-term brand value.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Our Process -->
+          <div class="pt-gutter-xl border-t border-light-outline-variant flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Our Process</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">From First Conversation to Final Execution.</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md">
+              <div class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono text-label-sm text-light-primary" data-design-text-token="label-sm">01 · DISCOVER</span>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Understanding Your Business</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">We begin by understanding your business, target audience, challenges, and expectations.</p>
+              </div>
+              <div class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono text-label-sm text-light-primary" data-design-text-token="label-sm">02 · STRATEGIZE</span>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Research &amp; Planning</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">We study your market, competitors, and opportunities to develop a suitable strategy.</p>
+              </div>
+              <div class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono text-label-sm text-light-primary" data-design-text-token="label-sm">03 · CREATE</span>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Strategy &amp; Creative Direction</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">We develop a creative direction, concepts, and project roadmap based on your goals.</p>
+              </div>
+              <div class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono text-label-sm text-light-primary" data-design-text-token="label-sm">04 · EXECUTE</span>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Production &amp; Execution</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Our team brings the plan to life through design, content, marketing, and digital execution.</p>
+              </div>
+              <div class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono text-label-sm text-light-primary" data-design-text-token="label-sm">05 · OPTIMIZE</span>
+                <h3 class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Review &amp; Improvement</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">We evaluate performance, gather feedback, and identify ways to improve continuously.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Industries We Work With -->
+          <div class="pt-gutter-xl border-t border-light-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Industries We Work With</h3>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tailored solutions across 9 high-growth sectors</span>
+            </div>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-1.5 font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Retail &amp; Shopping</span>
+              <span class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-1.5 font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Fashion &amp; Lifestyle</span>
+              <span class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-1.5 font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Beauty &amp; Cosmetics</span>
+              <span class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-1.5 font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Food &amp; Hospitality</span>
+              <span class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-1.5 font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Weddings &amp; Events</span>
+              <span class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-1.5 font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Healthcare &amp; Wellness</span>
+              <span class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-1.5 font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Real Estate &amp; Construction</span>
+              <span class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-1.5 font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Education &amp; Professional Services</span>
+              <span class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-1.5 font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Startups &amp; Small Businesses</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Our Work / Portfolio -->
+      <section id="work" class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-md">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Our Work · Portfolio</span>
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">Ideas Into Impact. Creativity Into Experience.</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Explore selected projects showcasing our approach to branding, digital marketing, creative production, and business growth.</p>
+          </div>
+          <a href="#portfolio-filters" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary hover:underline shrink-0">
+            <span data-design-text-token="label-lg">Explore Our Portfolio</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <!-- Portfolio Categories -->
+        <div id="portfolio-filters" class="flex flex-wrap items-center gap-gutter-sm mb-gutter-lg" role="group" aria-label="Portfolio categories">
+          <button type="button" data-filter="all" class="portfolio-filter-btn rounded-full px-gutter-md py-1.5 font-body text-label-lg bg-light-primary text-light-on-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">All Projects</span>
+          </button>
+          <button type="button" data-filter="branding" class="portfolio-filter-btn rounded-full px-gutter-md py-1.5 font-body text-label-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Branding &amp; Identity</span>
+          </button>
+          <button type="button" data-filter="production" class="portfolio-filter-btn rounded-full px-gutter-md py-1.5 font-body text-label-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Reels &amp; Video Production</span>
+          </button>
+          <button type="button" data-filter="digital" class="portfolio-filter-btn rounded-full px-gutter-md py-1.5 font-body text-label-lg bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Digital Marketing &amp; Web</span>
+          </button>
+        </div>
+
+        <!-- Project Case Studies -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Case Study 1 -->
+          <article data-category="branding production" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="portfolio-card h-full flex flex-col justify-between gap-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-sm overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSrCZzf4--b9FeDRsKNALAR3CkyGoWoFVTR_R2uaL-6_HW4M1RPvIBSNAXRMrcIIANBil8R413A9khRuqxATR9x20idhD9jtUKcH1TBJAP5GsReetNxdHinVwN6LFVyk1uFyIBXQFhTGbZSfJb3erPpR_hEDQSxOypongpJ9KE0Zve5QKAhkUqvaLe7OFAEH0xehnanqqlNmy0u9ihYaDXWXZDlBHZVD4ZNEgC-YgB1o3cdVGnpguuxYX_vA" alt="Commercial creative production shoot for retail and fashion brand" class="w-full h-56 object-cover" data-stitch-original-src="5ffb355db9e3410d===../../images/gengrow_production.jpg">
+              </div>
+              <header class="flex items-center justify-between gap-gutter-md">
+                <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Fashion &amp; Lifestyle · Retail</span>
+                <span class="inline-flex items-center rounded-full bg-light-secondary-container px-gutter-md py-1 font-mono text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Branding &amp; Production</span>
+              </header>
+              <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Vanya Atelier</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                <strong class="text-light-on-surface">Challenge:</strong> Fragmented visual identity and inconsistent social reels across seasonal launches.
+                <strong class="text-light-on-surface">Strategy &amp; Execution:</strong> Developed a cohesive brand guideline, studio lookbook photography, and a 30-day Reels launch calendar.
+              </p>
+            </div>
+            <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">DELIVERABLES: LOGO · BRAND GUIDELINES · STUDIO SHOOT · REELS CAMPAIGN</span>
+            </div>
+          </article>
+
+          <!-- Case Study 2 -->
+          <article data-category="digital production" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="portfolio-card h-full flex flex-col justify-between gap-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-sm overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDAdEXCoIYYglV4hGA23SRK5QBdK7oVpumS0aFYiHbG9WTc2mGMYGgh-gB75gWSjtg06p4q3KuPW67lk2YLaY9V0CpaF_0QWBdlZ2rDfnKBSsUS2HEtgTmGbKVH3YmZ7dttr5aicBO24S16zarW8HIB1ubBV7qtJSnPZEL6zjP-0X6REPODgn8TtnGOIr_u4962m6acCi6Mwxme6tnD6xkovIQc0UlvMePXY6jzbnAAg10rk4UFzOXkeoWgG6M" alt="Hospitality dining room digital marketing and local visibility project" class="w-full h-56 object-cover" data-stitch-original-src="ffab92c7764f9a69===../../images/case_marigold_bistro.jpg">
+              </div>
+              <header class="flex items-center justify-between gap-gutter-md">
+                <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">Food &amp; Hospitality · Hyderabad</span>
+                <span class="inline-flex items-center rounded-full bg-light-secondary-container px-gutter-md py-1 font-mono text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Digital &amp; Local SEO</span>
+              </header>
+              <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Saffron Courtyard Kitchen</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                <strong class="text-light-on-surface">Challenge:</strong> Low local search discovery and underperforming Meta ad reach for weekend dining.
+                <strong class="text-light-on-surface">Strategy &amp; Execution:</strong> Rebuilt Google Business Profile, launched mobile-first landing pages, and ran geo-targeted Reels ads.
+              </p>
+            </div>
+            <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">DELIVERABLES: WEBSITE · GOOGLE BUSINESS PROFILE · META ADS · REELS</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact & Project Enquiry Section -->
+      <section id="enquiry-section" class="border-t border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-section-sm md:py-section-md">
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Column 1: Editorial Intro -->
+            <div class="flex flex-col justify-center gap-gutter-sm">
+              <div class="inline-flex items-center gap-gutter-sm self-start rounded-full bg-light-secondary-container px-gutter-md py-1.5">
+                <span class="font-mono text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">CONTACT &amp; PROJECT ENQUIRY</span>
+              </div>
+
+              <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+                Let’s Build Something Great Together.
+              </h2>
+
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Have an idea, a new business, or a brand that needs a fresh direction? Share your goals below and we’ll respond within 24 hours with a tailored growth roadmap.
+              </p>
+            </div>
+
+            <!-- Column 2: Founder / Growth Lead Portrait Card -->
+            <div class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col sm:flex-row items-start gap-gutter-md">
+                <div class="w-24 h-28 rounded-sm overflow-hidden bg-light-surface-container-low border border-light-outline-variant shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkePBgIvMLkW6xo7vMeo5f42f-LUVm4D3I-mAu_1gnHBzoIDUB1G7httKijQFnuQ0rlDVwIyFHs9joyC1i3R2WXAHSZiDfdewQtppCG-fyifuk64fTpBJeX-jSjfmT13MbwL2VgKD2zMeD1nUTXl3Q2x4fdOw2vQerMQ18CYiV8lzhvyw1f5a_5FEM_ngg0ry8yauiyXBqSHIMx84-7vlGRhDMZCEHiHJ4T7upZ7Ijxiz8dmrnE2V4M3Q" alt="GenGrow Space founder and lead growth strategist" class="w-full h-full object-cover object-top" data-stitch-original-src="95dcad138fcf29a6===../../uploads/img_4918-bd58df.png">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-primary uppercase" data-design-text-token="label-sm">DIRECT STRATEGY CONSULTATION</span>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Speak With Our Lead Strategist</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                    Every enquiry is reviewed personally—no automated sales scripts. Expect a 20-minute discovery call focused on your brand’s next growth stage.
+                  </p>
+                </div>
+              </div>
+
+              <div class="pt-gutter-md border-t border-light-outline-variant grid grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">RESPONSE TIME</span>
+                  <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Under 24 Hours</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">COVERAGE</span>
+                  <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Hyderabad &amp; India</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Column 3: Direct Contact Details -->
+            <div class="h-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <span class="font-mono text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">DIRECT CHANNELS</span>
+
+              <div class="flex flex-col gap-gutter-md">
+                <a href="mailto:hello@gengrowspace.com" class="flex items-center gap-gutter-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                  <span class="w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">mail</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">EMAIL</span>
+                    <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">hello@gengrowspace.com</span>
+                  </div>
+                </a>
+
+                <a href="tel:+919849000000" class="flex items-center gap-gutter-md text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                  <span class="w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">call</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">PHONE / WHATSAPP</span>
+                    <span class="font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">+91 98490 00000</span>
+                  </div>
+                </a>
+
+                <div class="flex items-center gap-gutter-md">
+                  <span class="w-10 h-10 rounded-full bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">location_on</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">STUDIO LOCATION</span>
+                    <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Hyderabad · Telangana · Across India</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZX5wttmfXDPY7lGXtrAAEUZ6eTKVRDSCjp-nn8Tee04Jv9jG-32HlqBPj7J9uNuf77lZ1GJyUxVX3kN4dXyzYl2BnNgEYlRhnBDdvhxpa8v-9ua_yjqDiPeexQe1KPDW03-th1WfU1X2cL81cQMBDNC8lo2gRCEejNiYaOl0DIrUNIFxfjr6FtitFzxHksbNxyfgn7JfriAsBCBHZdofJLkvo96PH9_5JqVYx5w6wgkFCJhE0ujJhevM" alt="GenGrow Space logo" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant shrink-0" data-stitch-original-src="045574497ac8a558===../../uploads/whatsapp-image-2026-12-18-at-22-52-57-52738c.jpg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">GenGrow Space – Grow Beyond Limits.</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Your Brand Has Potential. Let’s Unlock It. · Hyderabad | Telangana | Across India</span>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#about" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">
+            <span data-design-text-token="body-sm">About</span>
+          </a>
+          <a href="#services" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">
+            <span data-design-text-token="body-sm">Services</span>
+          </a>
+          <a href="#work" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">
+            <span data-design-text-token="body-sm">Our Work</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // Service Tabs Interaction
+      const tablist = document.querySelector('[role="tablist"]');
+      if (tablist) {
+        const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+        const panels = tabs.map(function (t) {
+          return document.getElementById(t.getAttribute('aria-controls'));
+        });
+
+        function activateTab(index) {
+          tabs.forEach(function (tab, i) {
+            const isSelected = i === index;
+            tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+            if (isSelected) {
+              tab.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant', 'hover:bg-light-surface-container-low');
+              tab.classList.add('bg-light-primary', 'text-light-on-primary');
+            } else {
+              tab.classList.remove('bg-light-primary', 'text-light-on-primary');
+              tab.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant', 'hover:bg-light-surface-container-low');
+            }
+            if (panels[i]) {
+              if (isSelected) panels[i].removeAttribute('hidden');
+              else panels[i].setAttribute('hidden', '');
+            }
+          });
+        }
+
+        tabs.forEach(function (tab, idx) {
+          tab.addEventListener('click', function () { activateTab(idx); });
+          tab.addEventListener('keydown', function (e) {
+            let nextIdx = idx;
+            if (e.key === 'ArrowRight') nextIdx = (idx + 1) % tabs.length;
+            else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + tabs.length) % tabs.length;
+            else if (e.key === 'Home') nextIdx = 0;
+            else if (e.key === 'End') nextIdx = tabs.length - 1;
+            else return;
+            e.preventDefault();
+            tabs[nextIdx].focus();
+            activateTab(nextIdx);
+          });
+        });
+      }
+
+      // Portfolio Category Filter
+      const filterBtns = Array.from(document.querySelectorAll('.portfolio-filter-btn'));
+      const cards = Array.from(document.querySelectorAll('.portfolio-card'));
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            const active = b === btn;
+            b.classList.toggle('bg-light-primary', active);
+            b.classList.toggle('text-light-on-primary', active);
+            b.classList.toggle('bg-light-surface-container-lowest', !active);
+            b.classList.toggle('text-light-on-surface-variant', !active);
+            b.classList.toggle('border', !active);
+            b.classList.toggle('border-light-outline-variant', !active);
+          });
+          cards.forEach(function (card) {
+            const cats = (card.getAttribute('data-category') || '').split(' ');
+            if (filter === 'all' || cats.includes(filter)) {
+              card.removeAttribute('hidden');
+            } else {
+              card.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      // Multi-select Service Chips
+      const serviceChips = Array.from(document.querySelectorAll('.service-chip'));
+      serviceChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const isSelected = chip.getAttribute('aria-pressed') === 'true';
+          const next = !isSelected;
+          chip.setAttribute('aria-pressed', next ? 'true' : 'false');
+
+          const existingIcon = chip.querySelector('.material-symbols-outlined');
+          if (next) {
+            chip.classList.remove('bg-light-surface-container-low', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant', 'hover:bg-light-surface-container');
+            chip.classList.add('bg-light-primary', 'text-light-on-primary');
+            if (!existingIcon) {
+              const icon = document.createElement('span');
+              icon.className = 'material-symbols-outlined text-title-md';
+              icon.setAttribute('aria-hidden', 'true');
+              icon.textContent = 'check';
+              chip.insertBefore(icon, chip.firstChild);
+            }
+          } else {
+            chip.classList.remove('bg-light-primary', 'text-light-on-primary');
+            chip.classList.add('bg-light-surface-container-low', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant', 'hover:bg-light-surface-container');
+            if (existingIcon) existingIcon.remove();
+          }
+        });
+      });
+
+      // Single-select Chip Groups (Budget & Timeline)
+      function setupSingleSelect(selector) {
+        const chips = Array.from(document.querySelectorAll(selector));
+        chips.forEach(function (chip) {
+          chip.addEventListener('click', function () {
+            chips.forEach(function (c) {
+              const active = c === chip;
+              c.setAttribute('aria-pressed', active ? 'true' : 'false');
+              if (active) {
+                c.classList.remove('bg-light-surface-container-low', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant', 'hover:bg-light-surface-container');
+                c.classList.add('bg-light-primary', 'text-light-on-primary');
+              } else {
+                c.classList.remove('bg-light-primary', 'text-light-on-primary');
+                c.classList.add('bg-light-surface-container-low', 'text-light-on-surface-variant', 'border', 'border-light-outline-variant', 'hover:bg-light-surface-container');
+              }
+            });
+          });
+        });
+      }
+      setupSingleSelect('.budget-chip');
+      setupSingleSelect('.timeline-chip');
+
+      // Form Submission & Interactive Summary
+      const form = document.getElementById('enquiry-form');
+      const formError = document.getElementById('form-error');
+      const confirmation = document.getElementById('enquiry-confirmation');
+      const confirmationText = document.getElementById('enquiry-confirmation-text');
+      const summaryServices = document.getElementById('summary-services');
+      const summaryBudget = document.getElementById('summary-budget');
+      const summaryTimeline = document.getElementById('summary-timeline');
+      const resetBtn = document.getElementById('enquiry-reset');
+
+      if (form && confirmation) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = (document.getElementById('enq-name').value || '').trim();
+          const brand = (document.getElementById('enq-brand').value || '').trim();
+          const email = (document.getElementById('enq-email').value || '').trim();
+          const phone = (document.getElementById('enq-phone').value || '').trim();
+
+          if (!name || !brand || !email || !phone) {
+            if (formError) formError.removeAttribute('hidden');
+            return;
+          }
+          if (formError) formError.setAttribute('hidden', '');
+
+          const selectedServices = serviceChips
+            .filter(function (c) { return c.getAttribute('aria-pressed') === 'true'; })
+            .map(function (c) { return c.getAttribute('data-service'); });
+          const activeBudget = document.querySelector('.budget-chip[aria-pressed="true"]');
+          const activeTimeline = document.querySelector('.timeline-chip[aria-pressed="true"]');
+
+          confirmationText.textContent = 'Thank you, ' + name + '. Our GenGrow Space team has received your project brief for ' + brand + ' and will reach out to ' + email + ' within 24 hours.';
+          summaryServices.textContent = selectedServices.length ? selectedServices.join(', ') : 'General Growth Consultation';
+          summaryBudget.textContent = activeBudget ? activeBudget.getAttribute('data-budget') : 'To be discussed';
+          summaryTimeline.textContent = activeTimeline ? activeTimeline.getAttribute('data-timeline') : 'Flexible';
+
+          form.setAttribute('hidden', '');
+          confirmation.removeAttribute('hidden');
+        });
+      }
+
+      if (resetBtn && form && confirmation) {
+        resetBtn.addEventListener('click', function () {
+          form.reset();
+          if (formError) formError.setAttribute('hidden', '');
+          confirmation.setAttribute('hidden', '');
+          form.removeAttribute('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>
