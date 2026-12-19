@@ -424,8 +424,12 @@ export const TIMELINE_OPTIONS = [
 
 export const CONTACT_INFO = {
   email: 'Gengrowspace@gmail.com',
+  instagramHandle: '@gengrowspace',
+  instagramHref:
+    'https://www.instagram.com/gengrowspace?bqrl=Nm1oa2Fvb3NxcjB1&utm_source=qr',
   phoneDisplay: '+91 98668 45746',
   phoneHref: 'tel:+919866845746',
+  whatsappHref: 'https://wa.me/919866845746',
   location: 'Hyderabad · Telangana · Across India',
   responseTime: 'Under 24 Hours',
   coverage: 'Hyderabad & India',
