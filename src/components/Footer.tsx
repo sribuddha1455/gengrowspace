@@ -16,7 +16,7 @@ export function Footer() {
             <span className="font-headline text-xl text-on-surface">
               GenGrow Space — Grow Beyond Limits.
             </span>
-            <span className="font-mono text-xs text-on-surface-variant">
+            <span className="font-label text-xs text-on-surface-variant">
               Your Brand Has Potential. Let&apos;s Unlock It. · Hyderabad | Telangana |
               Across India
             </span>

@@ -10,7 +10,7 @@ export function AboutSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           {/* Left Column: Introduction & Who We Are */}
           <div className="lg:col-span-6 flex flex-col gap-4">
-            <span className="font-mono text-xs font-medium tracking-wider text-primary">
+            <span className="font-label text-xs font-medium tracking-wider text-primary">
               Introduction · About Us
             </span>
             <h2
@@ -39,7 +39,7 @@ export function AboutSection() {
           {/* Right Column: Mission, Vision, Philosophy & Values */}
           <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
             <article className="rounded-sm bg-surface-container-lowest border border-outline-variant p-6 flex flex-col gap-2">
-              <span className="font-mono text-xs font-medium tracking-wider text-primary">
+              <span className="font-label text-xs font-medium tracking-wider text-primary">
                 Our Mission
               </span>
               <p className="text-[15px] leading-6 text-on-surface-variant">
@@ -49,7 +49,7 @@ export function AboutSection() {
             </article>
 
             <article className="rounded-sm bg-surface-container-lowest border border-outline-variant p-6 flex flex-col gap-2">
-              <span className="font-mono text-xs font-medium tracking-wider text-primary">
+              <span className="font-label text-xs font-medium tracking-wider text-primary">
                 Our Vision
               </span>
               <p className="text-[15px] leading-6 text-on-surface-variant">
@@ -61,7 +61,7 @@ export function AboutSection() {
 
             <article className="sm:col-span-2 rounded-sm bg-surface-container-lowest border border-outline-variant p-6 flex flex-col gap-4">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                <span className="font-mono text-xs font-medium tracking-wider text-primary">
+                <span className="font-label text-xs font-medium tracking-wider text-primary">
                   Our Philosophy
                 </span>
                 <span className="text-base font-semibold text-on-surface">

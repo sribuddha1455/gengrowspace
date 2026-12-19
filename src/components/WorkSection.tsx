@@ -57,7 +57,7 @@ export function WorkSection() {
     <section id="work" className="max-w-7xl mx-auto px-6 md:px-8 py-14 md:py-16">
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
         <div className="flex flex-col gap-2 max-w-2xl">
-          <span className="font-mono text-xs font-medium tracking-wider text-primary">
+          <span className="font-label text-xs font-medium tracking-wider text-primary">
             Our Work · Portfolio
           </span>
           <h2
@@ -72,7 +72,7 @@ export function WorkSection() {
           </p>
         </div>
 
-        <span className="font-mono text-xs text-on-surface-variant tabular-nums shrink-0">
+        <span className="font-label text-xs text-on-surface-variant tabular-nums shrink-0">
           Showing {visibleStudies.length} of {CASE_STUDIES.length} projects
         </span>
       </div>
@@ -129,10 +129,10 @@ export function WorkSection() {
                 <PortfolioArtwork study={study} interactive />
 
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-                  <span className="font-mono font-medium tracking-wider text-primary">
+                  <span className="font-label font-medium tracking-wider text-primary">
                     {study.sector}
                   </span>
-                  <span className="font-mono text-secondary font-medium">
+                  <span className="font-label text-secondary font-medium">
                     {study.badgeLabel}
                   </span>
                 </div>
@@ -152,7 +152,7 @@ export function WorkSection() {
               </div>
 
               <div className="pt-4 border-t border-outline-variant flex flex-wrap items-center justify-between gap-3">
-                <span className="font-mono text-xs text-on-surface-variant">
+                <span className="font-label text-xs text-on-surface-variant">
                   {study.deliverables.join(' · ')}
                 </span>
                 <button
@@ -183,7 +183,7 @@ export function WorkSection() {
           <div className="animate-panel-enter w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-md bg-surface-container-lowest border border-outline-variant p-6 md:p-8 flex flex-col gap-6">
             <div className="flex items-start justify-between gap-4">
               <div className="flex flex-col gap-1">
-                <span className="font-mono text-xs font-medium tracking-wider text-primary">
+                <span className="font-label text-xs font-medium tracking-wider text-primary">
                   {selectedCaseStudy.sector} · {selectedCaseStudy.badgeLabel}
                 </span>
                 <h3
@@ -208,7 +208,7 @@ export function WorkSection() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="flex flex-col gap-1.5">
-                <h4 className="font-mono text-xs font-medium tracking-wider text-primary">
+                <h4 className="font-label text-xs font-medium tracking-wider text-primary">
                   The Challenge
                 </h4>
                 <p className="text-[15px] leading-6 text-on-surface-variant">
@@ -216,7 +216,7 @@ export function WorkSection() {
                 </p>
               </div>
               <div className="flex flex-col gap-1.5">
-                <h4 className="font-mono text-xs font-medium tracking-wider text-primary">
+                <h4 className="font-label text-xs font-medium tracking-wider text-primary">
                   Our Approach
                 </h4>
                 <p className="text-[15px] leading-6 text-on-surface-variant">
@@ -226,7 +226,7 @@ export function WorkSection() {
             </div>
 
             <div className="flex flex-col gap-3 pt-4 border-t border-outline-variant">
-              <h4 className="font-mono text-xs font-medium tracking-wider text-primary">
+              <h4 className="font-label text-xs font-medium tracking-wider text-primary">
                 Execution Highlights
               </h4>
               <ul className="flex flex-col gap-2">
@@ -242,13 +242,13 @@ export function WorkSection() {
             </div>
 
             <div className="rounded-sm bg-surface-container-low p-5 flex flex-col gap-1.5">
-              <span className="font-mono text-xs font-medium tracking-wider text-on-surface-variant">
+              <span className="font-label text-xs font-medium tracking-wider text-on-surface-variant">
                 Outcome &amp; Deliverables
               </span>
               <p className="text-[15px] leading-6 text-on-surface">
                 {selectedCaseStudy.outcomeSummary}
               </p>
-              <p className="font-mono text-xs text-primary pt-1">
+              <p className="font-label text-xs text-primary pt-1">
                 {selectedCaseStudy.deliverables.join(' · ')}
               </p>
             </div>

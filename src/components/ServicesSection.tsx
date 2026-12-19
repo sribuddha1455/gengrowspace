@@ -25,7 +25,7 @@ export function ServicesSection() {
     <section id="services" className="max-w-7xl mx-auto px-6 md:px-8 py-14 md:py-16">
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
         <div className="flex flex-col gap-2 max-w-2xl">
-          <span className="font-mono text-xs font-medium tracking-wider text-primary">
+          <span className="font-label text-xs font-medium tracking-wider text-primary">
             What We Do · Complete Solutions
           </span>
           <h2
@@ -86,7 +86,7 @@ export function ServicesSection() {
           className="animate-panel-enter rounded-md bg-surface-container-lowest border border-outline-variant p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
         >
           <div className="lg:col-span-6 flex flex-col gap-4">
-            <span className="font-mono text-xs font-medium tracking-wider text-primary">
+            <span className="font-label text-xs font-medium tracking-wider text-primary">
               {activeService.fullTitle}
             </span>
             <h3

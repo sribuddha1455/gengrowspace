@@ -10,7 +10,7 @@ export function ProcessSection() {
         {/* Why Choose GenGrow Space */}
         <div className="flex flex-col gap-6">
           <div className="flex flex-col gap-2 max-w-2xl">
-            <span className="font-mono text-xs font-medium tracking-wider text-primary">
+            <span className="font-label text-xs font-medium tracking-wider text-primary">
               Why Choose GenGrow Space
             </span>
             <h2
@@ -39,7 +39,7 @@ export function ProcessSection() {
         {/* Our Process */}
         <div className="pt-8 border-t border-outline-variant flex flex-col gap-6">
           <div className="flex flex-col gap-2 max-w-2xl">
-            <span className="font-mono text-xs font-medium tracking-wider text-primary">
+            <span className="font-label text-xs font-medium tracking-wider text-primary">
               Our Process
             </span>
             <h2
@@ -56,7 +56,7 @@ export function ProcessSection() {
                 key={item.step}
                 className="rounded-sm bg-surface-container-lowest border border-outline-variant p-5 flex flex-col gap-2"
               >
-                <span className="font-mono text-xs font-medium tracking-wider text-primary tabular-nums">
+                <span className="font-label text-xs font-medium tracking-wider text-primary tabular-nums">
                   {item.step} · {item.phase}
                 </span>
                 <h3 className="text-base font-semibold text-on-surface">{item.title}</h3>

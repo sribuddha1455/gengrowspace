@@ -8,7 +8,7 @@ export function HeroSection() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
         {/* Left Column (7 cols) */}
         <div className="lg:col-span-7 flex flex-col justify-center gap-6">
-          <p className="font-mono text-xs font-medium tracking-wider text-secondary">
+          <p className="font-label text-xs font-medium tracking-wider text-secondary">
             Personal Branding · Digital Marketing · Creative Production · Web · Growth
           </p>
 
@@ -59,23 +59,13 @@ export function HeroSection() {
             />
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 rounded-sm bg-surface-container-lowest border border-outline-variant p-5">
-            <div className="flex flex-col gap-1">
-              <span className="font-mono text-xs font-medium tracking-wider text-on-surface-variant">
-                Specialty
-              </span>
-              <span className="text-lg font-semibold tracking-tight text-on-surface">
-                Creative Space
-              </span>
-            </div>
-            <div className="flex flex-col gap-1 border-t sm:border-t-0 sm:border-l border-outline-variant pt-4 sm:pt-0 sm:pl-5">
-              <span className="font-mono text-xs font-medium tracking-wider text-on-surface-variant">
-                Service Reach
-              </span>
-              <span className="text-lg font-semibold tracking-tight text-on-surface">
-                Hyderabad · India
-              </span>
-            </div>
+          <div className="rounded-sm bg-surface-container-lowest border border-outline-variant p-5 flex flex-col items-center text-center gap-1">
+            <span className="font-label text-xs font-medium tracking-wider text-on-surface-variant">
+              Service Reach
+            </span>
+            <span className="text-lg font-semibold tracking-tight text-on-surface">
+              Hyderabad · Telangana · India
+            </span>
           </div>
         </div>
       </div>

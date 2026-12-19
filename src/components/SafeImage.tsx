@@ -24,7 +24,7 @@ export function SafeImage({
         className={`flex flex-col items-center justify-center gap-2 bg-gradient-to-br from-surface-container-low via-surface-container to-surface-variant text-on-surface-variant p-4 ${className}`}
       >
         <ImageOff className="w-6 h-6 text-primary/70" aria-hidden="true" />
-        <span className="font-mono text-xs text-center tracking-wide">
+        <span className="font-label text-xs text-center tracking-wide">
           {fallbackLabel}
         </span>
       </div>

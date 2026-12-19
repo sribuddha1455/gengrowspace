@@ -12,7 +12,7 @@ export function EnquirySection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Column 1: Editorial Intro */}
           <div className="lg:col-span-4 flex flex-col justify-center gap-3">
-            <span className="font-mono text-xs font-medium tracking-wider text-secondary">
+            <span className="font-label text-xs font-medium tracking-wider text-secondary">
               Contact &amp; Project Enquiry
             </span>
 
@@ -44,7 +44,7 @@ export function EnquirySection() {
                   />
                 </div>
                 <div className="flex flex-col gap-1">
-                  <span className="font-mono text-xs font-medium tracking-wider text-primary">
+                  <span className="font-label text-xs font-medium tracking-wider text-primary">
                     Direct Strategy Consultation
                   </span>
                   <h3 className="font-headline text-2xl font-normal text-on-surface">
@@ -79,7 +79,7 @@ export function EnquirySection() {
             {/* Direct Channels & Response Metadata */}
             <div className="md:col-span-5 pt-6 md:pt-0 md:pl-8 border-t md:border-t-0 md:border-l border-outline-variant flex flex-col justify-between gap-6">
               <div className="flex flex-col gap-4">
-                <span className="font-mono text-xs font-medium tracking-wider text-on-surface-variant">
+                <span className="font-label text-xs font-medium tracking-wider text-on-surface-variant">
                   Direct Channels
                 </span>
 
@@ -92,7 +92,7 @@ export function EnquirySection() {
                       <Mail className="w-4 h-4 text-primary" aria-hidden="true" />
                     </span>
                     <div className="flex flex-col min-w-0">
-                      <span className="font-mono text-xs text-on-surface-variant">
+                      <span className="font-label text-xs text-on-surface-variant">
                         Email
                       </span>
                       <span className="text-[14px] font-medium text-on-surface truncate">
@@ -109,7 +109,7 @@ export function EnquirySection() {
                       <Phone className="w-4 h-4 text-primary" aria-hidden="true" />
                     </span>
                     <div className="flex flex-col">
-                      <span className="font-mono text-xs text-on-surface-variant">
+                      <span className="font-label text-xs text-on-surface-variant">
                         Phone / WhatsApp
                       </span>
                       <span className="text-[14px] font-medium text-on-surface tabular-nums">
@@ -123,7 +123,7 @@ export function EnquirySection() {
                       <MapPin className="w-4 h-4 text-primary" aria-hidden="true" />
                     </span>
                     <div className="flex flex-col">
-                      <span className="font-mono text-xs text-on-surface-variant">
+                      <span className="font-label text-xs text-on-surface-variant">
                         Studio Location
                       </span>
                       <span className="text-[14px] font-medium text-on-surface">
@@ -135,7 +135,7 @@ export function EnquirySection() {
               </div>
 
               <div className="pt-4 border-t border-outline-variant flex flex-col gap-0.5">
-                <span className="font-mono text-xs text-on-surface-variant">
+                <span className="font-label text-xs text-on-surface-variant">
                   Coverage
                 </span>
                 <span className="text-sm font-semibold text-on-surface">
