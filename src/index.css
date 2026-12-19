@@ -67,6 +67,12 @@
     color: var(--color-on-surface);
     font-family: var(--font-body);
   }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-headline);
+  }
 }
 
 /* Smooth focus and reduced motion compliance */

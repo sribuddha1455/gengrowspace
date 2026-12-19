@@ -27,7 +27,9 @@ export function ProcessSection() {
                 key={item.title}
                 className="rounded-sm bg-surface-container-lowest border border-outline-variant p-6 flex flex-col gap-1.5"
               >
-                <h3 className="text-base font-semibold text-on-surface">{item.title}</h3>
+                <h3 className="font-headline text-xl leading-snug font-normal text-on-surface">
+                  {item.title}
+                </h3>
                 <p className="text-[13px] leading-5 text-on-surface-variant">
                   {item.description}
                 </p>
@@ -59,7 +61,9 @@ export function ProcessSection() {
                 <span className="font-label text-xs font-medium tracking-wider text-primary tabular-nums">
                   {item.step} · {item.phase}
                 </span>
-                <h3 className="text-base font-semibold text-on-surface">{item.title}</h3>
+                <h3 className="font-headline text-xl leading-snug font-normal text-on-surface">
+                  {item.title}
+                </h3>
                 <p className="text-[13px] leading-5 text-on-surface-variant">
                   {item.description}
                 </p>
